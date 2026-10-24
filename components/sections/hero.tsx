@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import Link from "next/link"
-import { Download, Mail, MapPin } from "lucide-react"
+import { Download, Mail, MapPin, Phone, Globe } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { AnimatedSection } from "@/components/animated-section"
@@ -18,7 +18,7 @@ export function Hero() {
                         <AnimatedSection delay={200} direction="right">
                             <div className="inline-flex items-center rounded-full border px-3 py-1 text-sm bg-muted/50 mb-4">
                                 <span className="text-primary">⚡</span>
-                                <span className="ml-2">Ready to Innovate</span>
+                                <span className="ml-2 font-medium">Over 4 Years of Experience • Open to New Opportunities</span>
                             </div>
                         </AnimatedSection>
 
@@ -31,16 +31,16 @@ export function Hero() {
 
                             <AnimatedSection delay={600} direction="right">
                                 <h2 className="text-xl font-semibold text-muted-foreground sm:text-2xl">
-                                    Software Engineer | Fullstack Developer
+                                    Software Engineer <span className="text-primary font-normal text-lg sm:text-xl">(Backend Main • Frontend Sub)</span>
                                 </h2>
                             </AnimatedSection>
 
                             <AnimatedSection delay={800} direction="fade">
                                 <p className="max-w-[600px] text-muted-foreground md:text-xl">
                                     <TypingText
-                                        text="Delivering scalable, performant web apps with Angular, VueJS, and NestJS."
+                                        text="Architecting scalable backend microservices and dynamic web apps with Java Spring Boot, VueJS, Angular, Kafka, and Kubernetes."
                                         delay={1000}
-                                        speed={50}
+                                        speed={40}
                                     />
                                 </p>
                             </AnimatedSection>
@@ -49,41 +49,58 @@ export function Hero() {
                         <AnimatedSection delay={1200} direction="up">
                             <div className="flex flex-col space-y-2 text-muted-foreground">
                                 <div className="flex items-center">
-                                    <MapPin className="mr-2 h-4 w-4" />
-                                    <span>Hanoi, Vietnam</span>
+                                    <MapPin className="mr-2 h-4 w-4 text-primary shrink-0" />
+                                    <span>Yên Xá, Thanh Liệt, Hà Nội, Vietnam</span>
                                 </div>
                                 <div className="flex items-center">
-                                    <Mail className="mr-2 h-4 w-4" />
+                                    <Phone className="mr-2 h-4 w-4 text-primary shrink-0" />
+                                    <a href="tel:0345973150" className="hover:underline">
+                                        0345973150
+                                    </a>
+                                </div>
+                                <div className="flex items-center">
+                                    <Mail className="mr-2 h-4 w-4 text-primary shrink-0" />
                                     <a href="mailto:chung.lnt20062000@gmail.com" className="hover:underline">
                                         chung.lnt20062000@gmail.com
                                     </a>
                                 </div>
-                                <div className="flex items-center space-x-4">
-                                    <Link href="https://linkedin.com/in/chunglnt0609" className="hover:underline">
+                                <div className="flex items-center flex-wrap gap-x-4 gap-y-1 pt-1">
+                                    <Link href="https://linkedin.com/in/chunglnt0609" target="_blank" rel="noopener noreferrer" className="hover:underline text-primary font-medium">
                                         LinkedIn
                                     </Link>
-                                    <span>|</span>
-                                    <Link href="https://github.com/chungTA0609" className="hover:underline">
+                                    <span>•</span>
+                                    <Link href="https://github.com/chungTA0609" target="_blank" rel="noopener noreferrer" className="hover:underline text-primary font-medium">
                                         GitHub
+                                    </Link>
+                                    <span>•</span>
+                                    <Link href="https://chunglnt-portfolio-web.vercel.app" target="_blank" rel="noopener noreferrer" className="hover:underline text-primary font-medium flex items-center">
+                                        <Globe className="mr-1 h-3.5 w-3.5" /> Web Portfolio
                                     </Link>
                                 </div>
                             </div>
                         </AnimatedSection>
 
                         <StaggeredContainer staggerDelay={150} baseDelay={1400}>
-                            <div className="flex" style={{ gap: "10px" }}>
+                            <div className="flex flex-wrap gap-3 pt-2">
                                 <Link href="#projects">
                                     <Button className="hover:scale-105 transition-transform">View Projects</Button>
+                                </Link>
+                                <Link href="#experience">
+                                    <Button variant="outline" className="hover:scale-105 transition-transform">
+                                        Experience
+                                    </Button>
                                 </Link>
                                 <Link href="#contact">
                                     <Button variant="outline" className="hover:scale-105 transition-transform">
                                         Contact Me
                                     </Button>
                                 </Link>
-                                <Button variant="outline" className="flex items-center hover:scale-105 transition-transform">
-                                    <Download className="mr-2 h-4 w-4" />
-                                    Download Resume
-                                </Button>
+                                <a href="mailto:chung.lnt20062000@gmail.com?subject=Job%20Opportunity%20-%20Software%20Engineer">
+                                    <Button variant="secondary" className="flex items-center hover:scale-105 transition-transform">
+                                        <Mail className="mr-2 h-4 w-4" />
+                                        Hire Me
+                                    </Button>
+                                </a>
                             </div>
                         </StaggeredContainer>
                     </div>

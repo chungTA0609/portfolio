@@ -39,13 +39,13 @@ export function Header() {
                     <div className="flex flex-1 items-center justify-between space-x-2 md:justify-end">
                         <ThemeToggle />
                         <nav className="flex items-center space-x-2">
-                            <Link href="https://github.com/chungTA0609" target="_blank" rel="noreferrer">
+                            <Link href="https://github.com/chungTA0609" target="_blank" rel="noopener noreferrer">
                                 <div className="inline-flex h-9 w-9 items-center justify-center rounded-md bg-background text-sm font-medium transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50">
                                     <Github className="h-5 w-5" />
                                     <span className="sr-only">GitHub</span>
                                 </div>
                             </Link>
-                            <Link href="https://linkedin.com/in/chunglnt0609" target="_blank" rel="noreferrer">
+                            <Link href="https://linkedin.com/in/chunglnt0609" target="_blank" rel="noopener noreferrer">
                                 <div className="inline-flex h-9 w-9 items-center justify-center rounded-md bg-background text-sm font-medium transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50">
                                     <Linkedin className="h-5 w-5" />
                                     <span className="sr-only">LinkedIn</span>

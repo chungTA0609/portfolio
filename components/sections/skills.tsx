@@ -9,50 +9,54 @@ import { Code, Database, Settings, Palette } from "lucide-react"
 export function Skills() {
     const skillCategories = [
         {
-            id: "frontend",
-            label: "Frontend",
-            icon: <Palette className="h-5 w-5" />,
-            color: "from-blue-500/20 to-cyan-500/20",
-            borderColor: "border-blue-500/30",
-            skills: [
-                { name: "Angular 14", level: 80, category: "Framework" },
-                { name: "VueJS 2/3", level: 85, category: "Framework" },
-                { name: "React", level: 80, category: "Framework" },
-                { name: "NuxtJS", level: 85, category: "Framework" },
-                { name: "TypeScript", level: 80, category: "Language" },
-                { name: "HTML5", level: 80, category: "Markup" },
-                { name: "CSS3", level: 80, category: "Styling" },
-                { name: "WebSocket", level: 50, category: "Protocol" },
-                { name: "Nginx", level: 50, category: "Server" },
-                { name: "Frontend Security", level: 65, category: "Security" },
-            ],
-        },
-        {
             id: "backend",
-            label: "Backend",
+            label: "Backend (Main)",
             icon: <Database className="h-5 w-5" />,
             color: "from-green-500/20 to-emerald-500/20",
             borderColor: "border-green-500/30",
             skills: [
-                { name: "NestJS", level: 70, category: "Framework" },
-                { name: "Java Spring Boot", level: 60, category: "Framework" },
-                { name: "PostgreSQL", level: 60, category: "Database" },
-                { name: "Docker", level: 60, category: "Container" },
-                { name: "Communication Protocols", level: 60, category: "Protocol" },
+                { name: "Java Spring Boot", level: 80, category: "Framework" },
+                { name: "PostgreSQL", level: 70, category: "Database" },
+                { name: "Docker", level: 70, category: "Container" },
+                { name: "Kubernetes", level: 60, category: "Orchestration" },
+                { name: "Apache Kafka", level: 60, category: "Streaming" },
+                { name: "ELK Stack", level: 60, category: "Logging & Tracing" },
+                { name: "NestJS", level: 60, category: "Framework" },
+                { name: "Mockito & JUnit", level: 50, category: "Testing" },
+            ],
+        },
+        {
+            id: "frontend",
+            label: "Frontend (Sub)",
+            icon: <Palette className="h-5 w-5" />,
+            color: "from-blue-500/20 to-cyan-500/20",
+            borderColor: "border-blue-500/30",
+            skills: [
+                { name: "TypeScript / JavaScript", level: 80, category: "Language" },
+                { name: "VueJS 2 / 3", level: 80, category: "Framework" },
+                { name: "NuxtJS", level: 80, category: "Framework" },
+                { name: "React", level: 70, category: "Framework" },
+                { name: "Redux / Vuex", level: 85, category: "State Management" },
+                { name: "Angular 14", level: 80, category: "Framework" },
+                { name: "HTML5 & CSS3", level: 80, category: "Styling" },
+                { name: "Jest", level: 70, category: "Testing" },
+                { name: "Frontend Security", level: 60, category: "Security" },
+                { name: "Nginx", level: 60, category: "Server" },
             ],
         },
         {
             id: "devops",
-            label: "DevOps & Tools",
+            label: "CI/CD, Tools & AI",
             icon: <Settings className="h-5 w-5" />,
             color: "from-purple-500/20 to-pink-500/20",
             borderColor: "border-purple-500/30",
             skills: [
-                { name: "Git", level: 80, category: "Version Control" },
-                { name: "GitHub Actions", level: 60, category: "CI/CD" },
-                { name: "Jira", level: 60, category: "Project Management" },
-                { name: "Linux", level: 50, category: "OS" },
-                { name: "SonarQube", level: 50, category: "Code Quality" },
+                { name: "GitHub Actions", level: 70, category: "CI/CD" },
+                { name: "MCP & AI Coding Agents", level: 70, category: "AI & Automation" },
+                { name: "Git & Git Flow", level: 80, category: "Version Control" },
+                { name: "Jira", level: 80, category: "Project Management" },
+                { name: "Product Deployment", level: 70, category: "DevOps" },
+                { name: "Automated CVE Remediation", level: 70, category: "Security" },
             ],
         },
     ]
@@ -89,6 +93,12 @@ export function Skills() {
             "Project Management": "bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-300",
             OS: "bg-lime-100 text-lime-800 dark:bg-lime-900/30 dark:text-lime-300",
             "Code Quality": "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300",
+            Orchestration: "bg-sky-100 text-sky-800 dark:bg-sky-900/30 dark:text-sky-300",
+            Streaming: "bg-fuchsia-100 text-fuchsia-800 dark:bg-fuchsia-900/30 dark:text-fuchsia-300",
+            "Logging & Tracing": "bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-300",
+            Testing: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300",
+            "AI & Automation": "bg-violet-100 text-violet-800 dark:bg-violet-900/30 dark:text-violet-300",
+            DevOps: "bg-rose-100 text-rose-800 dark:bg-rose-900/30 dark:text-rose-300",
         }
         return colors[category as keyof typeof colors] || "bg-gray-100 text-gray-800 dark:bg-gray-900/30 dark:text-gray-300"
     }
@@ -110,13 +120,13 @@ export function Skills() {
 
                     <AnimatedSection delay={200} direction="scale">
                         <p className="max-w-[100%] leading-normal text-muted-foreground sm:text-lg sm:leading-7">
-                            My technical expertise across frontend, backend, and DevOps technologies with proficiency levels.
+                            Core technical expertise across Backend (Main), Frontend (Sub), Cloud DevOps, and AI-assisted workflows.
                         </p>
                     </AnimatedSection>
 
                     <AnimatedSection delay={400} direction="up">
                         <div className="mx-auto max-w-6xl mt-12 w-full">
-                            <Tabs defaultValue="frontend" className="w-full">
+                            <Tabs defaultValue="backend" className="w-full">
                                 <TabsList className="grid w-full grid-cols-1 sm:grid-cols-3 mb-8 bg-muted/50 p-1 rounded-xl">
                                     {skillCategories.map((category) => (
                                         <TabsTrigger

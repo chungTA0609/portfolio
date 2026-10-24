@@ -13,20 +13,36 @@ export function About() {
                     </AnimatedSection>
 
                     <AnimatedSection delay={200} direction="fade">
-                        <p className="max-w-[100%] leading-normal text-muted-foreground sm:text-lg sm:leading-7">
-                            Experienced Frontend Developer with 2+ years of hands-on experience in Angular, VueJS, and React. Strong
-                            grasp of fullstack development using NestJS, MySQL, and Spring Boot. Passionate about building robust
-                            systems with clean architecture and effective teamwork.
+                        <p className="max-w-[100%] leading-normal text-muted-foreground sm:text-lg sm:leading-7 text-center">
+                            Software Engineer with over four years of experience creating dynamic web applications. Skilled in
+                            component-based architecture, state management, and API integration, with a foundational knowledge of
+                            backend technologies like Spring Boot and PostgreSQL, allowing me to contribute to end-to-end solutions.
+                            My goal is to secure a role with opportunities for professional growth and career advancement.
                         </p>
                     </AnimatedSection>
 
-                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 mt-8 w-full max-w-4xl">
-                        <AnimatedSection delay={400} direction="left">
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 mt-8 w-full max-w-5xl">
+                        <AnimatedSection delay={300} direction="left">
                             <Card className="hover:scale-105 transition-transform duration-300 hover:shadow-lg h-full">
                                 <CardContent className="flex flex-col items-center justify-center p-6 h-full min-h-[160px]">
                                     <span className="text-4xl mb-2">👨‍🎓</span>
-                                    <p className="text-center text-sm leading-relaxed">
-                                        Graduated from Hanoi University of Science and Technology
+                                    <h4 className="font-semibold text-sm mb-1 text-foreground">HUST Graduate</h4>
+                                    <p className="text-center text-xs text-muted-foreground leading-relaxed">
+                                        Hanoi University of Science and Technology (08/2018 - 05/2023)<br />
+                                        <strong className="text-foreground">Computer Engineering - Bachelor</strong>
+                                    </p>
+                                </CardContent>
+                            </Card>
+                        </AnimatedSection>
+
+                        <AnimatedSection delay={450} direction="up">
+                            <Card className="hover:scale-105 transition-transform duration-300 hover:shadow-lg h-full">
+                                <CardContent className="flex flex-col items-center justify-center p-6 h-full min-h-[160px]">
+                                    <span className="text-4xl mb-2">🌐</span>
+                                    <h4 className="font-semibold text-sm mb-1 text-foreground">Language Proficiency</h4>
+                                    <p className="text-center text-xs text-muted-foreground leading-relaxed">
+                                        <strong className="text-foreground">TOEIC 600 • CEFR - B1</strong><br />
+                                        Professional communication in international & cross-functional teams
                                     </p>
                                 </CardContent>
                             </Card>
@@ -35,18 +51,23 @@ export function About() {
                         <AnimatedSection delay={600} direction="up">
                             <Card className="hover:scale-105 transition-transform duration-300 hover:shadow-lg h-full">
                                 <CardContent className="flex flex-col items-center justify-center p-6 h-full min-h-[160px]">
-                                    <span className="text-4xl mb-2">🌐</span>
-                                    <p className="text-center text-sm leading-relaxed">TOEIC 600 – English CEFR B1</p>
+                                    <span className="text-4xl mb-2">⚡</span>
+                                    <h4 className="font-semibold text-sm mb-1 text-foreground">Engineering Breadth</h4>
+                                    <p className="text-center text-xs text-muted-foreground leading-relaxed">
+                                        <strong className="text-foreground">4+ Years Experience</strong><br />
+                                        Backend Microservices (Spring Boot, Kafka) & Modern Web (Vue, React, Angular)
+                                    </p>
                                 </CardContent>
                             </Card>
                         </AnimatedSection>
 
-                        <AnimatedSection delay={800} direction="right">
+                        <AnimatedSection delay={750} direction="right">
                             <Card className="hover:scale-105 transition-transform duration-300 hover:shadow-lg h-full">
                                 <CardContent className="flex flex-col items-center justify-center p-6 h-full min-h-[160px]">
                                     <span className="text-4xl mb-2">🚀</span>
-                                    <p className="text-center text-sm leading-relaxed">
-                                        Career Goal: Contribute to challenging projects and grow into a senior software engineer.
+                                    <h4 className="font-semibold text-sm mb-1 text-foreground">Career Objective</h4>
+                                    <p className="text-center text-xs text-muted-foreground leading-relaxed">
+                                        Deliver robust, high-performance systems and drive continuous professional excellence
                                     </p>
                                 </CardContent>
                             </Card>

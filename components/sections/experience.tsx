@@ -5,30 +5,70 @@ import { AnimatedSection } from "@/components/animated-section"
 export function Experience() {
     const experiences = [
         {
-            company: "ViettelPost",
-            period: "03/2024 – Now",
+            company: "Rikkeisoft – Samsung SDS Onsite",
+            period: "11/2025 – Present",
             role: "Software Engineer",
-            tasks: ["Develop new UI for internal tools", "Code reviews, documentation, deployment"],
-            direction: "right" as const,
-        },
-        {
-            company: "FPT Software",
-            period: "03/2023 – 03/2024",
-            role: "Frontend Engineer",
-            tasks: ["Implement client features, unit test with Jest"],
+            tasks: [
+                "Designed and deployed scalable new cloud modules and functional enhancements aligned with business and customer requirements.",
+                "Maintained and refactored legacy core systems to eliminate technical debt, enhance stability, and optimize runtime performance.",
+                "Handled product-level incident resolution, performing root-cause analysis (RCA) on customer-reported issues and delivering SLA-compliant hotfixes.",
+                "Remediated application vulnerabilities and third-party dependency CVEs flagged by automated AI-driven security scanners.",
+                "Integrated AI coding agents, Model Context Protocol (MCP), and custom agent skills into daily engineering workflows to accelerate debugging and task execution.",
+            ],
             direction: "left" as const,
         },
         {
-            company: "Rikkeisoft",
-            period: "03/2022 – 03/2023",
-            role: "Frontend Developer",
-            tasks: ["Build interfaces, mentor newcomers"],
-            direction: "right" as const,
+            company: "ViettelPost – NOC System",
+            period: "03/2024 – 10/2025",
+            role: "Software Engineer",
+            tasks: [
+                "Built new product interfaces and extended core operational UI serving all Viettel Post employees and customers.",
+                "Developed scalable frontend architecture with Angular 14 & Ionic Framework and implemented backend microservices with Spring Boot.",
+                "Conducted rigorous peer code reviews and authored technical documentation for maintainability.",
+                "Handled continuous deployment pipelines to development and staging environments.",
+            ],
+            direction: "left" as const,
         },
         {
-            company: "Internships",
-            period: "2021 – 2022",
-            role: "Fullstack Intern (Angular, .NET) at VTI & Trí Nam",
+            company: "FPT Software – Hofuri-M",
+            period: "03/2023 – 03/2024",
+            role: "Software Engineer",
+            tasks: [
+                "Built web features for an enterprise Japanese financial platform using Vue 3, translating Figma designs into accessible, responsive interfaces.",
+                "Integrated financial market-data APIs with optimistic updates and resilient error boundaries.",
+                "Wrote Jest tests to lift test coverage by 100%, ensuring zero regression and coordinating weekly demos with Japanese clients.",
+            ],
+            direction: "left" as const,
+        },
+        {
+            company: "Rikkeisoft – Myforex",
+            period: "03/2022 – 03/2023",
+            role: "Developer",
+            tasks: [
+                "Developed SEO-friendly, server-rendered pages using Nuxt, Vue 2, Vuex, and TypeScript for a high-traffic Forex portal.",
+                "Improved Lighthouse performance scores through code-splitting, asset optimization, and architectural review checklists.",
+                "Onboarded and mentored new engineers on frontend component architecture and coding standards.",
+            ],
+            direction: "left" as const,
+        },
+        {
+            company: "VTI Corporation",
+            period: "07/2021 – 12/2021",
+            role: "Software Engineer Intern",
+            tasks: [
+                "Built and tested full-stack features across Angular front ends and .NET back ends.",
+                "Collaborated in Agile/Scrum stand-ups, followed sprint plans, wrote unit tests, and deployed to staging environments.",
+            ],
+            direction: "left" as const,
+        },
+        {
+            company: "Trí Nam",
+            period: "03/2021 – 06/2021",
+            role: "Software Engineer Intern",
+            tasks: [
+                "Interned on an Angular and .NET stack, implementing CRUD modules, fixing defects, and adhering to Git Flow.",
+                "Wrote integration tests and technical hand-off documentation for senior engineers.",
+            ],
             direction: "left" as const,
         },
     ]
@@ -43,7 +83,7 @@ export function Experience() {
 
                     <AnimatedSection delay={200} direction="fade">
                         <p className="max-w-[100%] leading-normal text-muted-foreground sm:text-lg sm:leading-7">
-                            My professional journey and work experience.
+                            My professional journey and track record in delivering software engineering solutions.
                         </p>
                     </AnimatedSection>
 
@@ -53,7 +93,7 @@ export function Experience() {
                             <div className="absolute left-4 md:left-1/2 md:-translate-x-0.5 top-0 bottom-0 w-0.5 bg-border"></div>
 
                             <div className="space-y-12">
-                                {experiences.reverse().map((exp, index) => (
+                                {experiences.map((exp, index) => (
                                     <AnimatedSection key={exp.company} delay={400 + index * 200} direction={exp.direction}>
                                         <div
                                             className={`relative flex items-start ${index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
