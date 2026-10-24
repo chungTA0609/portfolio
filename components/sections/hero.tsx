@@ -95,17 +95,10 @@ export function Hero() {
                                         Contact Me
                                     </Button>
                                 </Link>
-<<<<<<< HEAD
                                 <a href="mailto:chung.lnt20062000@gmail.com?subject=Job%20Opportunity%20-%20Software%20Engineer">
                                     <Button variant="secondary" className="flex items-center hover:scale-105 transition-transform">
                                         <Mail className="mr-2 h-4 w-4" />
                                         Hire Me
-=======
-                                <a href="/files/[Software-Engineer] ChungLNT.pdf" download="Le-Nguyen-Thanh-Chung.pdf">
-                                    <Button variant="outline" className="flex items-center hover:scale-105 transition-transform">
-                                        <Download className="mr-2 h-4 w-4" />
-                                        Download Resume
->>>>>>> 59ff5085e1468ad682b9ad88a5c877bdd841819f
                                     </Button>
                                 </a>
                             </div>
